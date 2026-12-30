@@ -1,0 +1,12 @@
+{
+  "bindings": [
+    {"control": "shift y", "action": "uas_front_up"},
+    {"control": "lshift y", "action": "uas_front_up"},
+    {"control": "ctrl y", "action": "uas_front_down"},
+    {"control": "y", "action": "uas_front_reset"},
+    {"control": "shift g", "action": "uas_rear_up"},
+    {"control": "lshift g", "action": "uas_rear_up"},
+    {"control": "ctrl g", "action": "uas_rear_down"},
+    {"control": "g", "action": "uas_rear_reset"}
+  ]
+}
