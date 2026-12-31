@@ -43,12 +43,10 @@ Ctrl + G в стандартной раскладке BeamNG включает о
 
 После обновления мода тоже нужен полный перезапуск игры.
 
-## Состав архива
+## Как скачать?
 
-- `scripts/universal_air_suspension/modScript.lua` загружает мод.
-- `lua/ge/extensions/universalAirSuspension.lua` находит пружины и собирает пневмобаллоны.
-- `lua/vehicle/extensions/auto/universalAirSuspension.lua` управляет давлением, звуком и сохранением высоты после R.
-- `lua/ge/extensions/core/input/actions/universalAirSuspension.json` добавляет действия управления.
-- `settings/inputmaps/keyboard_universalAirSuspension.json` задаёт клавиши.
+Просто скачайте `universal_air_suspension.zip`, он лежит в Releases и закиньте этот .zip файл в папку Mods в коренной папке BeamNG.Drive.
 
-Исходники лежат в этих же папках репозитория. Готовый архив для установки: `universal_air_suspension.zip`.
+НЕ РАСПАКОВЫВАЙТЕ ФАЙЛ, НУЖНО ИМЕННО САМ .ZIP ЗАКИНУТЬ В ЭТУ ПАПКУ!
+
+Если в коренной папке BeamNG.Drive нет папки `mods` просто создайте его и закиньте туда мод.
